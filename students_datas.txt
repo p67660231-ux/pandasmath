@@ -1,0 +1,662 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "rollNo": "STU001",
+    "age": 18,
+    "gender": "Male",
+    "class": "12",
+    "section": "A",
+    "email": "aarav.sharma@example.com",
+    "phone": "9876543210",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "marks": {
+      "English": 85,
+      "Mathematics": 92,
+      "Physics": 88,
+      "Chemistry": 90,
+      "Computer": 95
+    }
+  },
+  {
+    "id": 2,
+    "name": "Ananya Das",
+    "rollNo": "STU002",
+    "age": 17,
+    "gender": "Female",
+    "class": "12",
+    "section": "A",
+    "email": "ananya.das@example.com",
+    "phone": "9876543211",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "marks": {
+      "English": 91,
+      "Mathematics": 89,
+      "Physics": 85,
+      "Chemistry": 90,
+      "Computer": 93
+    }
+  },
+  {
+    "id": 3,
+    "name": "Rahul Kumar",
+    "rollNo": "STU003",
+    "age": 18,
+    "gender": "Male",
+    "class": "12",
+    "section": "B",
+    "email": "rahul.kumar@example.com",
+    "phone": "9876543212",
+    "city": "Puri",
+    "state": "Odisha",
+    "marks": {
+      "English": 75,
+      "Mathematics": 80,
+      "Physics": 78,
+      "Chemistry": 82,
+      "Computer": 88
+    }
+  },
+  {
+    "id": 4,
+    "name": "Priya Mishra",
+    "rollNo": "STU004",
+    "age": 17,
+    "gender": "Female",
+    "class": "12",
+    "section": "B",
+    "email": "priya.mishra@example.com",
+    "phone": "9876543213",
+    "city": "Sambalpur",
+    "state": "Odisha",
+    "marks": {
+      "English": 88,
+      "Mathematics": 94,
+      "Physics": 90,
+      "Chemistry": 91,
+      "Computer": 96
+    }
+  },
+  {
+    "id": 5,
+    "name": "Sourav Nayak",
+    "rollNo": "STU005",
+    "age": 18,
+    "gender": "Male",
+    "class": "12",
+    "section": "C",
+    "email": "sourav.nayak@example.com",
+    "phone": "9876543214",
+    "city": "Balasore",
+    "state": "Odisha",
+    "marks": {
+      "English": 69,
+      "Mathematics": 72,
+      "Physics": 75,
+      "Chemistry": 70,
+      "Computer": 81
+    }
+  },
+  {
+    "id": 6,
+    "name": "Sneha Patra",
+    "rollNo": "STU006",
+    "age": 17,
+    "gender": "Female",
+    "class": "12",
+    "section": "C",
+    "email": "sneha.patra@example.com",
+    "phone": "9876543215",
+    "city": "Rourkela",
+    "state": "Odisha",
+    "marks": {
+      "English": 93,
+      "Mathematics": 95,
+      "Physics": 92,
+      "Chemistry": 94,
+      "Computer": 99
+    }
+  },
+  {
+    "id": 7,
+    "name": "Rohit Behera",
+    "rollNo": "STU007",
+    "age": 18,
+    "gender": "Male",
+    "class": "12",
+    "section": "A",
+    "email": "rohit.behera@example.com",
+    "phone": "9876543216",
+    "city": "Angul",
+    "state": "Odisha",
+    "marks": {
+      "English": 82,
+      "Mathematics": 87,
+      "Physics": 84,
+      "Chemistry": 86,
+      "Computer": 89
+    }
+  },
+  {
+    "id": 8,
+    "name": "Pooja Sahu",
+    "rollNo": "STU008",
+    "age": 17,
+    "gender": "Female",
+    "class": "12",
+    "section": "B",
+    "email": "pooja.sahu@example.com",
+    "phone": "9876543217",
+    "city": "Jharsuguda",
+    "state": "Odisha",
+    "marks": {
+      "English": 79,
+      "Mathematics": 81,
+      "Physics": 80,
+      "Chemistry": 83,
+      "Computer": 87
+    }
+  },
+  {
+    "id": 9,
+    "name": "Aditya Panda",
+    "rollNo": "STU009",
+    "age": 18,
+    "gender": "Male",
+    "class": "12",
+    "section": "A",
+    "email": "aditya.panda@example.com",
+    "phone": "9876543218",
+    "city": "Berhampur",
+    "state": "Odisha",
+    "marks": {
+      "English": 90,
+      "Mathematics": 91,
+      "Physics": 92,
+      "Chemistry": 89,
+      "Computer": 94
+    }
+  },
+  {
+    "id": 10,
+    "name": "Kavya Mohanty",
+    "rollNo": "STU010",
+    "age": 17,
+    "gender": "Female",
+    "class": "12",
+    "section": "C",
+    "email": "kavya.mohanty@example.com",
+    "phone": "9876543219",
+    "city": "Jajpur",
+    "state": "Odisha",
+    "marks": {
+      "English": 84,
+      "Mathematics": 88,
+      "Physics": 85,
+      "Chemistry": 87,
+      "Computer": 90
+    }
+  },
+  {
+    "id": 11,
+    "name": "Amit Rout",
+    "rollNo": "STU011",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "A",
+    "email": "amit.rout@example.com",
+    "phone": "9876543220",
+    "city": "Kendrapara",
+    "state": "Odisha",
+    "marks": {
+      "English": 72,
+      "Mathematics": 75,
+      "Physics": 73,
+      "Chemistry": 70,
+      "Computer": 78
+    }
+  },
+  {
+    "id": 12,
+    "name": "Neha Singh",
+    "rollNo": "STU012",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "A",
+    "email": "neha.singh@example.com",
+    "phone": "9876543221",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "marks": {
+      "English": 95,
+      "Mathematics": 96,
+      "Physics": 94,
+      "Chemistry": 97,
+      "Computer": 98
+    }
+  },
+  {
+    "id": 13,
+    "name": "Deepak Jena",
+    "rollNo": "STU013",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "B",
+    "email": "deepak.jena@example.com",
+    "phone": "9876543222",
+    "city": "Bhadrak",
+    "state": "Odisha",
+    "marks": {
+      "English": 77,
+      "Mathematics": 80,
+      "Physics": 79,
+      "Chemistry": 81,
+      "Computer": 84
+    }
+  },
+  {
+    "id": 14,
+    "name": "Ishita Roy",
+    "rollNo": "STU014",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "B",
+    "email": "ishita.roy@example.com",
+    "phone": "9876543223",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "marks": {
+      "English": 89,
+      "Mathematics": 92,
+      "Physics": 91,
+      "Chemistry": 93,
+      "Computer": 95
+    }
+  },
+  {
+    "id": 15,
+    "name": "Vikash Pradhan",
+    "rollNo": "STU015",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "C",
+    "email": "vikash.pradhan@example.com",
+    "phone": "9876543224",
+    "city": "Koraput",
+    "state": "Odisha",
+    "marks": {
+      "English": 68,
+      "Mathematics": 70,
+      "Physics": 69,
+      "Chemistry": 72,
+      "Computer": 76
+    }
+  },
+  {
+    "id": 16,
+    "name": "Riya Sen",
+    "rollNo": "STU016",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "C",
+    "email": "riya.sen@example.com",
+    "phone": "9876543225",
+    "city": "Bolangir",
+    "state": "Odisha",
+    "marks": {
+      "English": 86,
+      "Mathematics": 87,
+      "Physics": 88,
+      "Chemistry": 85,
+      "Computer": 90
+    }
+  },
+  {
+    "id": 17,
+    "name": "Manish Sethi",
+    "rollNo": "STU017",
+    "age": 18,
+    "gender": "Male",
+    "class": "10",
+    "section": "A",
+    "email": "manish.sethi@example.com",
+    "phone": "9876543226",
+    "city": "Keonjhar",
+    "state": "Odisha",
+    "marks": {
+      "English": 81,
+      "Mathematics": 83,
+      "Science": 84,
+      "Social Science": 82,
+      "Computer": 88
+    }
+  },
+  {
+    "id": 18,
+    "name": "Aditi Ghosh",
+    "rollNo": "STU018",
+    "age": 16,
+    "gender": "Female",
+    "class": "10",
+    "section": "A",
+    "email":  "marks": {
+      "English": 84,
+      "Mathematics": 88,
+      "Physics": 85,
+      "Chemistry": 87,
+      "Computer": 90
+    }
+  },
+  {
+    "id": 11,
+    "name": "Amit Rout",
+    "rollNo": "STU011",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "A",
+    "email": "amit.rout@example.com",
+    "phone": "9876543220",
+    "city": "Kendrapara",
+    "state": "Odisha",
+    "marks": {
+      "English": 72,
+      "Mathematics": 75,
+      "Physics": 73,
+      "Chemistry": 70,
+      "Computer": 78
+    }
+  },
+  {
+    "id": 12,
+    "name": "Neha Singh",
+    "rollNo": "STU012",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "A",
+    "email": "neha.singh@example.com",
+    "phone": "9876543221",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "marks": {
+      "English": 95,
+      "Mathematics": 96,
+      "Physics": 94,
+      "Chemistry": 97,
+      "Computer": 98
+    }
+  },
+  {
+    "id": 13,
+    "name": "Deepak Jena",
+    "rollNo": "STU013",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "B",
+    "email": "deepak.jena@example.com",
+    "phone": "9876543222",
+    "city": "Bhadrak",
+    "state": "Odisha",
+    "marks": {
+      "English": 77,
+      "Mathematics": 80,
+      "Physics": 79,
+      "Chemistry": 81,
+      "Computer": 84
+    }
+  },
+  {
+    "id": 14,
+    "name": "Ishita Roy",
+    "rollNo": "STU014",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "B",
+    "email": "ishita.roy@example.com",
+    "phone": "9876543223",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "marks": {
+      "English": 89,
+      "Mathematics": 92,
+      "Physics": 91,
+      "Chemistry": 93,
+      "Computer": 95
+    }
+  },
+  {
+    "id": 15,
+    "name": "Vikash Pradhan",
+    "rollNo": "STU015",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "C",
+    "email": "vikash.pradhan@example.com",
+    "phone": "9876543224",
+    "city": "Koraput",
+    "state": "Odisha",
+    "marks": {
+      "English": 68,
+      "Mathematics": 70,
+      "Physics": 69,
+      "Chemistry": 72,
+      "Computer": 76
+    }
+  },
+  {
+    "id": 16,
+    "name": "Riya Sen",
+    "rollNo": "STU016",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "C",
+    "email": "riya.sen@example.com",
+    "phone": "9876543225",
+    "city": "Bolangir",
+    "state": "Odisha",
+    "marks": {
+      "English": 86,
+      "Mathematics": 87,
+      "Physics": 88,
+      "Chemistry": 85,
+      "Computer": 90
+    }
+  },
+  {
+    "id": 17,
+    "name": "Manish Sethi",
+    "rollNo": "STU017",
+    "age": 18,
+    "gender": "Male",
+    "class": "10",
+    "section": "A",
+    "email": "manish.sethi@example.com",
+    "phone": "9876543226",
+    "city": "Keonjhar",
+    "state": "Odisha",
+    "marks": {
+      "English": 81,
+      "Mathematics": 83,
+      "Science": 84,
+      "Social Science": 82,
+      "Computer": 88
+    }
+  },
+  {
+    "id": 18,
+    "name": "Aditi Ghosh",
+    "rollNo": "STU018",
+    "age": 16,
+    "gender": "Female",
+    "class": "10",
+    "section": "A",
+    "email":  "marks": {
+      "English": 84,
+      "Mathematics": 88,
+      "Physics": 85,
+      "Chemistry": 87,
+      "Computer": 90
+    }
+  },
+  {
+    "id": 11,
+    "name": "Amit Rout",
+    "rollNo": "STU011",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "A",
+    "email": "amit.rout@example.com",
+    "phone": "9876543220",
+    "city": "Kendrapara",
+    "state": "Odisha",
+    "marks": {
+      "English": 72,
+      "Mathematics": 75,
+      "Physics": 73,
+      "Chemistry": 70,
+      "Computer": 78
+    }
+  },
+  {
+    "id": 12,
+    "name": "Neha Singh",
+    "rollNo": "STU012",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "A",
+    "email": "neha.singh@example.com",
+    "phone": "9876543221",
+    "city": "Bhubaneswar",
+    "state": "Odisha",
+    "marks": {
+      "English": 95,
+      "Mathematics": 96,
+      "Physics": 94,
+      "Chemistry": 97,
+      "Computer": 98
+    }
+  },
+  {
+    "id": 13,
+    "name": "Deepak Jena",
+    "rollNo": "STU013",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "B",
+    "email": "deepak.jena@example.com",
+    "phone": "9876543222",
+    "city": "Bhadrak",
+    "state": "Odisha",
+    "marks": {
+      "English": 77,
+      "Mathematics": 80,
+      "Physics": 79,
+      "Chemistry": 81,
+      "Computer": 84
+    }
+  },
+  {
+    "id": 14,
+    "name": "Ishita Roy",
+    "rollNo": "STU014",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "B",
+    "email": "ishita.roy@example.com",
+    "phone": "9876543223",
+    "city": "Cuttack",
+    "state": "Odisha",
+    "marks": {
+      "English": 89,
+      "Mathematics": 92,
+      "Physics": 91,
+      "Chemistry": 93,
+      "Computer": 95
+    }
+  },
+  {
+    "id": 15,
+    "name": "Vikash Pradhan",
+    "rollNo": "STU015",
+    "age": 18,
+    "gender": "Male",
+    "class": "11",
+    "section": "C",
+    "email": "vikash.pradhan@example.com",
+    "phone": "9876543224",
+    "city": "Koraput",
+    "state": "Odisha",
+    "marks": {
+      "English": 68,
+      "Mathematics": 70,
+      "Physics": 69,
+      "Chemistry": 72,
+      "Computer": 76
+    }
+  },
+  {
+    "id": 16,
+    "name": "Riya Sen",
+    "rollNo": "STU016",
+    "age": 17,
+    "gender": "Female",
+    "class": "11",
+    "section": "C",
+    "email": "riya.sen@example.com",
+    "phone": "9876543225",
+    "city": "Bolangir",
+    "state": "Odisha",
+    "marks": {
+      "English": 86,
+      "Mathematics": 87,
+      "Physics": 88,
+      "Chemistry": 85,
+      "Computer": 90
+    }
+  },
+  {
+    "id": 17,
+    "name": "Manish Sethi",
+    "rollNo": "STU017",
+    "age": 18,
+    "gender": "Male",
+    "class": "10",
+    "section": "A",
+    "email": "manish.sethi@example.com",
+    "phone": "9876543226",
+    "city": "Keonjhar",
+    "state": "Odisha",
+    "marks": {
+      "English": 81,
+      "Mathematics": 83,
+      "Science": 84,
+      "Social Science": 82,
+      "Computer": 88
+    }
+  },
+  {
+    "id": 18,
+    "name": "Aditi Ghosh",
+    "rollNo": "STU018",
+    "age": 16,
+    "gender": "Female",
+    "class": "10",
+    "section": "A",
+    "email": 
