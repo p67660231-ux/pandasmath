@@ -86,4 +86,5 @@ Some observations from the analysis:
 
 ---
 
-## Project Structure
+## Project Screenshorts
+<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/9794fcee-e9a9-45f9-84ba-d00ef0a52191" />
