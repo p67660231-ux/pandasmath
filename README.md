@@ -87,5 +87,6 @@ Some observations from the analysis:
 ---
 
 ## Project Screenshorts
-<img width="1920" height="1080" alt="Screenshot (1)" src="https://github.com/user-attachments/assets/7c2d5525-99bf-4ada-9742-b1ed8db92538" />
+<img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/18bff5ee-3555-4732-8ae5-246bfa246001" />
+
 
